@@ -17,6 +17,13 @@ Security is critical for operations that modify data. For actions like order can
 - **Context Verification**: Before a "write" operation is executed, Nova Lite analyzes the entire conversation history to verify explicit user intent.
 - **State Awareness**: Xaya validates the current state of an order from Amazon DynamoDB (e.g., ensuring it hasn't already been shipped) before requesting final confirmation.
 
+## Tech Stack
+*   **Amazon Bedrock** (Nova Sonic & Nova Lite)
+*   **LangChain** (Tool definition and schema management)
+*   **Amazon DynamoDB**
+*   **FastAPI** (Python)
+*   **React** (Vite + Tailwind CSS)
+
 ## A Data-Rich Dashboard
 Complementing the voice interface is a React-based dashboard that displays:
 - **Live Order Tracking**: A real-time view of order history synced with DynamoDB.

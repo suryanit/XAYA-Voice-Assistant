@@ -18,8 +18,9 @@ The system uses a dual-model approach on Amazon Bedrock to balance responsivenes
 - **Dashboard Interface**: A side-by-side view showing the chat transcript alongside a live order tracker and the agent's internal reasoning.
 
 ## Technical Stack
-- **Backend**: FastAPI (Python) managing Bedrock streams and DynamoDB resources.
+- **Backend**: FastAPI (Python) orchestrating Bedrock streams and LangChain-defined tools.
 - **Frontend**: React + Tailwind CSS with a custom LPCM audio pipeline.
+- **Tools**: LangChain for structured tool definition and schema management.
 - **Storage**: Amazon DynamoDB for orders, policies, and support tickets.
 
 ---
