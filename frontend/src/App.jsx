@@ -288,7 +288,7 @@ function App() {
                 <Activity size={48} className="text-white" />
             </div>
           <h1 className="text-4xl font-extrabold text-slate-900 mb-3 tracking-tight">XAYA</h1>
-          <p className="text-slate-500 mb-10 text-lg">Your intelligent voice-first shopping assistant.</p>
+          <p className="text-slate-500 mb-10 text-lg">Intelligent Voice Assistant for the AYA Store</p>
           <button 
             onClick={handleLogin}
             className="w-full py-4 bg-blue-600 text-white rounded-2xl font-bold text-xl hover:bg-blue-700 transition-all shadow-[0_10px_20px_-5px_rgba(37,99,235,0.4)] hover:-translate-y-1"
