@@ -24,7 +24,7 @@ This starts both the FastAPI backend and the Vite frontend.
 ## 3. Database Seeding
 Populate the DynamoDB tables with sample data:
 ```bash
-docker exec hackathon-backend-1 python seed_db.py
+docker-compose exec backend python seed_db.py
 ```
 This script creates the necessary tables and adds sample orders (Pending, Shipped, Delivered) and support policies.
 
